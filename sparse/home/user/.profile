@@ -13,7 +13,7 @@
 
 export EDITOR=nvim
 
-export PATH="${PATH}":"${HOME}/.local/bin":"${XDG_DATA_HOME}/cargo/bin"
+export PATH="${PATH}":"${HOME}/.local/bin":"${XDG_DATA_HOME}/cargo/bin:${HOME}/.local/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/"
 
 if [ "${XDG_DATA_HOME}" ]; then
     export HISTFILE="${XDG_DATA_HOME}/bash/history"
@@ -25,6 +25,10 @@ if [ "${XDG_DATA_HOME}" ]; then
     export ELECTRUMDIR="${XDG_DATA_HOME}/electrum"
     export SDKMAN_DIR="$XDG_DATA_HOME/sdkman"
     export RUSTUP_HOME="${XDG_DATA_HOME}/rustup"
+    export LESSHISTFILE="${XDG_DATA_HOME}/less/history"
+    export WINEPREFIX="${XDG_DATA_HOME}/wine"
+    export NVM_DIR="${XDG_DATA_HOME}/nvm"
+    export STDATADIR="${XDG_DATA_HOME}/syncthing"
 else
     export HISTFILE="${HOME}/.local/share/bash/history"
     export GNUPGHOME="${HOME}/.local/share/gnupg"
@@ -35,6 +39,20 @@ else
     export ELECTRUMDIR="${HOME}/.local/share/electrum"
     export SDKMAN_DIR="${HOME}/.local/share/sdkman"
     export RUSTUP_HOME="${HOME}/.local/share/rustup"
+    export LESSHISTFILE="${HOME}/.local/share/less/history"
+    export WINEPREFIX="${HOME}/.local/share/wine"
+    export NVM_DIR="${HOME}/.local/share/nvm"
+    export STDATADIR="${HOME}/.local/share/syncthing"
+fi
+
+if [ "${XDG_CONFIG_HOME}" ]; then
+    export GTK2_RC_FILES="${XDG_CONFIG_HOME}/gtk-2.0/gtkrc"
+    export NPM_CONFIG_INIT_MODULE="${XDG_CONFIG_HOME}/npm/config/npm-init.js"
+    export STCONFDIR="${XDG_CONFIG_HOME}/syncthing"
+else
+    export GTK2_RC_FILES="${HOME}/.config/gtk-2.0/gtkrc"
+    export NPM_CONFIG_INIT_MODULE="${HOME}/.config/npm/config/npm-init.js"
+    export STCONFDIR="${HOME}/.config/syncthing"
 fi
 
 if [ -n "${BASH_VERSION}" ]; then
@@ -43,19 +61,13 @@ if [ -n "${BASH_VERSION}" ]; then
     fi
 fi
 
-if [ "${XDG_STATE_HOME}" ]; then
-    export LESSHISTFILE="${XDG_DATA_HOME}/less/history"
+if [ "${XDG_CACHE_HOME}" ]; then
+    export NPM_CONFIG_CACHE="${XDG_CACHE_HOME}/npm"
 else
-    export LESSHISTFILE="${HOME}/.local/share/less/history"
+    export NPM_CONFIG_CACHE="${HOME}/.cache/npm"
 fi
 
-if [ "${XDG_CONFIG_HOME}" ]; then
-    export GTK2_RC_FILES="${XDG_CONFIG_HOME}/gtk-2.0/gtkrc"
-    export NPM_CONFIG_USERCONFIG="${XDG_CONFIG_HOME}/npm/npmrc"
-else
-    export GTK2_RC_FILES="${HOME}/.config/gtk-2.0/gtkrc"
-    export NPM_CONFIG_USERCONFIG="${HOME}/.config/npm/npmrc"
-fi
+export NPM_CONFIG_TMP="${XDG_RUNTIME_DIR}/npm"
 
 # LXD Directories
 export LXD_STORAGE_DIR="/storage/${USER}"
@@ -94,7 +106,7 @@ export LXD_XBOX360_GAMES_DIR="${LXD_GAMES_DIR}/XBOX360"
 export LXD_ZX_SPECTRUM_GAMES_DIR="${LXD_GAMES_DIR}/ZX Spectrum"
 export LXD_DOS_GAMES_DIR="${LXD_GAMES_DIR}/DOS"
 export LXD_WIN_GAMES_DIR="${LXD_GAMES_DIR}/Windows"
-export LXD_STEAMLIB_STORAGE_DIR="${LXD_GAMES_DIR}/Steamlib (storage)"
+export LXD_STEAMLIB_STORAGE_DIR="${LXD_GAMES_DIR}/Steam"
 export LXD_SAVED_VIDEOS_DIR="${LXD_VIDEO_DIR}/Saved"
 export LXD_PERSONAL_VIDEOS_DIR="${LXD_VIDEO_DIR}/Personal"
 export LXD_MOVIES_DIR="${LXD_VIDEO_DIR}/Movies"

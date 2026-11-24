@@ -1,0 +1,19 @@
+// -*- mode: jsonc -*-
+
+
+
+
+{
+    "modules-center": [
+        "hyprland/window"
+    ],
+
+    "hyprland/window": {
+        "format": "{title}",
+//         "rewrite":,
+//         "separate-outputs":,
+        "icon": false,
+        "icon-size": 24,
+        "expand": false
+    }
+}

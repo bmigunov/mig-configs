@@ -1,0 +1,68 @@
+// -*- mode: jsonc -*-
+
+
+
+
+{
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/submap"
+    ],
+
+    "hyprland/workspaces": {
+        "on-click": "hyprctl dispatch workspace {id}",
+        "on-scroll-down": "hyprctl dispatch 'hl.dsp.focus( { workspace = \"e+1\"} )'",
+        "on-scroll-up": "hyprctl dispatch 'hl.dsp.focus( { workspace = \"e-1\"} )'",
+        "format": "{name}",
+//         "format-icons":,
+//         "window-rewrite":,
+        "window-rewrite-default": "?",
+        "format-window-separator": " ",
+
+        "workspace-taskbar": {
+            "enable": false,
+            "update-active-window": false,
+            "reverse-direction": false,
+            "active-window-position": "none",
+            "format": "{icon}",
+            "icon-size": 16,
+            "icon-theme": [],
+            "orientation": "horizontal",
+            "ignore-list": [],
+            "on-click-window": ""
+        },
+
+        "show-special": true,
+        "special-visible-only": true,
+        "persistent-only": false,
+        "all-outputs": false,
+        "active-only": false,
+        "move-to-monitor": false,
+        "ignore-workspaces": [],
+        "sort-by": "default",
+        "expand": false
+    },
+
+    "hyprland/submap": {
+        "format": "{}",
+//         "rotate":,
+//         "max-length":,
+//         "min-length":,
+//         "align":,
+//         "justify":,
+//         "on-click":,
+//         "on-click-middle":,
+//         "on-click-right":,
+//         "on-update":,
+//         "on-scroll-up":,
+//         "on-scroll-down":,
+//         "smooth-scrolling-threshold":,
+        "tooltip": true,
+        "always-on": false,
+        "default-submap": "Default",
+//         "menu":,
+//         "menu-file":,
+        "menu-actions":[],
+        "expand": false
+    }
+}

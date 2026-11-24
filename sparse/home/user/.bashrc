@@ -205,10 +205,10 @@ if [ -x /usr/bin/dircolors ]; then
 fi
 
 # Alias definitions.
-if [ -f "${XDG_CONFIG_HOME}/bash/bash_aliases" ]; then
-    . "${XDG_CONFIG_HOME}/bash/bash_aliases"
-elif [ -f "${HOME}/.config/bash/bash_aliases" ]; then
-    . "${HOME}/.config/bash/bash_aliases"
+if [ -f "${XDG_CONFIG_HOME}/bash/aliases" ]; then
+    . "${XDG_CONFIG_HOME}/bash/aliases"
+elif [ -f "${HOME}/.config/bash/aliases" ]; then
+    . "${HOME}/.config/bash/aliases"
 fi
 
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
@@ -217,3 +217,6 @@ export SDKMAN_DIR="$XDG_DATA_HOME/sdkman"
 . "/home/bmigunov/.local/share/cargo/env"
 
 [ "$TERM" = "xterm-kitty" ] && alias ssh="kitty +kitten ssh"
+
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"

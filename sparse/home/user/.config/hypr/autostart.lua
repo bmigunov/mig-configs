@@ -1,0 +1,7 @@
+hl.on("hyprland.start", function ()
+    hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    hl.exec_cmd("systemctl --user start hypridle")
+    hl.exec_cmd("systemctl --user start hyprsunset")
+    hl.exec_cmd("systemctl --user start mako")
+    hl.exec_cmd("waybar & tg-ws-proxy & zen & steam & Telegram & discord & keepassxc & electrum & thunderbird-bin & obsidian")
+end)
