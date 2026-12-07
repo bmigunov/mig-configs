@@ -1,0 +1,16 @@
+[Unit]
+Description=Neko on Wayland
+Documentation=https://codeberg.org/look/wayneko/src/branch/master/README
+PartOf=graphical-session.target
+Wants=hyprpaper.service
+After=graphical-session.target hyprpaper.service
+
+[Service]
+Type=simple
+ExecStartPre=/bin/sleep 2
+ExecStart=/usr/local/bin/wayneko --layer background
+Slice=session.slice
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
