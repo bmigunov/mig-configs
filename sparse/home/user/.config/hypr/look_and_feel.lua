@@ -8,7 +8,7 @@ hl.config({
         border_size = 2,
         float_gaps = 0,
         gaps_in  = 2,
-        gaps_out = 4,
+        gaps_out = {top = 4, right = 4, bottom = 32, left = 4},
         gaps_workspaces = 0,
 
         col = {
@@ -96,12 +96,12 @@ hl.config({
 
         groupbar = {
             blur = false,
-            font_size = 8,
---             font_family = "",
+            font_size = 12,
+            font_family = "AnonymicePro Nerd Font Mono",
             font_weight_active = "normal",
             font_weight_inactive = "normal",
-            gaps_in = 2,
-            gaps_out = 2,
+            gaps_in = 1,
+            gaps_out = 1,
             gradients = false,
             gradient_round_only_edges = true,
             gradient_rounding = 2,
@@ -135,7 +135,7 @@ hl.config({
         animate_mouse_windowdragging = false,
         background_color = 0x111111,
         disable_hyprland_logo = false,
-        disable_splash_rendering = false,
+        disable_splash_rendering = true,
         font_family = "Sans",
         force_default_wallpaper = -1,
         render_unfocused_fps = 15,

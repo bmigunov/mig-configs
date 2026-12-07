@@ -13,7 +13,7 @@
 
 export EDITOR=nvim
 
-export PATH="${PATH}":"${HOME}/.local/bin":"${XDG_DATA_HOME}/cargo/bin:${HOME}/.local/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/"
+export PATH="${PATH}":"${HOME}/.local/bin":"${XDG_DATA_HOME}/cargo/bin:${HOME}/.local/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/":"/usr/games"
 
 if [ "${XDG_DATA_HOME}" ]; then
     export HISTFILE="${XDG_DATA_HOME}/bash/history"
@@ -29,6 +29,8 @@ if [ "${XDG_DATA_HOME}" ]; then
     export WINEPREFIX="${XDG_DATA_HOME}/wine"
     export NVM_DIR="${XDG_DATA_HOME}/nvm"
     export STDATADIR="${XDG_DATA_HOME}/syncthing"
+    export TERMINFO="${XDG_DATA_HOME}/terminfo"
+    export TERMINFO_DIRS="${XDG_DATA_HOME}/terminfo":"/usr/share/terminfo"
 else
     export HISTFILE="${HOME}/.local/share/bash/history"
     export GNUPGHOME="${HOME}/.local/share/gnupg"
@@ -43,6 +45,8 @@ else
     export WINEPREFIX="${HOME}/.local/share/wine"
     export NVM_DIR="${HOME}/.local/share/nvm"
     export STDATADIR="${HOME}/.local/share/syncthing"
+    export TERMINFO="${HOME}/.local/share/terminfo"
+    export TERMINFO_DIRS="${HOME}/.local/share/terminfo":"/usr/share/terminfo"
 fi
 
 if [ "${XDG_CONFIG_HOME}" ]; then
