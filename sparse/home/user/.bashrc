@@ -189,10 +189,10 @@ else
 fi
 unset color_prompt
 
-if [ -f "${LXD_SRC_DIR}/magicmonty/bash-git-prompt/gitprompt.sh" ]; then
+if [ -f "${MIG_SRC_DIR}/magicmonty/bash-git-prompt/gitprompt.sh" ]; then
     GIT_PROMPT_ONLY_IN_REPO=1
     GIT_PROMPT_THEME=Default
-    source "${LXD_SRC_DIR}/magicmonty/bash-git-prompt/gitprompt.sh"
+    source "${MIG_SRC_DIR}/magicmonty/bash-git-prompt/gitprompt.sh"
 fi
 
 # Enable color support of ls
