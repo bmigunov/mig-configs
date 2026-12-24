@@ -1,8 +1,8 @@
 [Desktop Entry]
 Name=Android Studio
 Comment=The Official IDE for Android
-Exec=/opt/bmigunov/android-studio/bin/studio.sh %f
-Icon=/opt/bmigunov/android-studio/bin/studio.png
+Exec=android-studio
+Icon=android-studio
 Terminal=false
 Type=Application
 Categories=Development;IDE;

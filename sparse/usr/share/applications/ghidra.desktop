@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Ghidra
 Comment=Software Reverse Engineering Framework
-Exec=/opt/bmigunov/ghidra_12.2_PUBLIC/ghidraRun
+Exec=ghidra
 Icon=/opt/bmigunov/ghidra_12.2_PUBLIC/docs/images/GHIDRA_1.png
 Terminal=false
 Type=Application
