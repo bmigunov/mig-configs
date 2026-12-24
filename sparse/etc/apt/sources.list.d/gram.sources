@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://codeberg.org/api/packages/GramEditor/debian
+Suites: gram
+Components: release
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/forgejo-GramEditor.asc
